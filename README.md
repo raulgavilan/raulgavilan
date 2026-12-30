@@ -1,16 +1,17 @@
-## Hi there 👋
+Hola, soy Raúl Gavilán 👋
 
-<!--
-**raulgavilan/raulgavilan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista Programador Senior de Luque, Paraguay. Desarrollo, mantengo y doy soporte a software empresarial.
 
-Here are some ideas to get you started:
+Con qué trabajo
+Lenguajes: Java, Python, JavaScript, SQL, PHP, Bash
+Frameworks y datos: Spring Boot, Vaadin, Odoo, FastAPI, PostgreSQL
+Herramientas: Git, Docker, Linux, Gradle, Claude Code
+Proyectos
+limpiador_excel (Python): limpia planillas de Excel y las convierte a CSV con perfiles configurables. Usa arquitectura hexagonal e incluye pruebas.
+flutter_todo_app (Flutter): aplicación de tareas con SQLite, recordatorios y tareas repetidas.
+Estudiando ahora
+Máster en Desarrollo con IA (BIG school)
+Máster en Ciberseguridad y Hacking Ético (BIG school)
+Contacto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn · rgavilan82@gmail.com
