@@ -1,4 +1,4 @@
-# Hola, soy Raúl Gavilán 👋
+# Soy Raúl Gavilán 👋
  
 Analista Programador Senior de Luque, Paraguay. Desarrollo, mantengo y doy soporte a software empresarial.
  
@@ -10,6 +10,7 @@ Analista Programador Senior de Luque, Paraguay. Desarrollo, mantengo y doy sopor
  
 ## Proyectos
  
+- **[english_learning_assistant](https://github.com/raulgavilan/english_learning_assistant)** (Python): práctica de inglés con lecciones propias y corrección con IA. Usa Streamlit, PostgreSQL y OpenAI.
 - **[limpiador_excel](https://github.com/raulgavilan/limpiador_excel)** (Python): limpia planillas de Excel y las convierte a CSV con perfiles configurables. Usa arquitectura hexagonal e incluye pruebas.
 - **[flutter_todo_app](https://github.com/raulgavilan/flutter_todo_app)** (Flutter): aplicación de tareas con SQLite, recordatorios y tareas repetidas.
  
